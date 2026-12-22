@@ -174,6 +174,120 @@
           "sizeBytes": 2481831936
         }
       ]
+    },
+    {
+      "id": "pyannote3-campplus",
+      "version": "int8-voxceleb-lm",
+      "role": "diarization",
+      "engine": "sherpa_diarization",
+      "tier": "low",
+      "minRamMb": 0,
+      "required": true,
+      "wifiOnly": false,
+      "files": [
+        {
+          "name": "segmentation.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/pyannote3-campplus-int8-voxceleb-lm/segmentation.onnx",
+          "sha256": "d582f4b4c6b48205de7e0643c57df0df5615a3c176189be3fc461e9d18827b5d",
+          "sizeBytes": 1540506
+        },
+        {
+          "name": "embedding.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/pyannote3-campplus-int8-voxceleb-lm/embedding.onnx",
+          "sha256": "0be5daa2973ccf935ff75016ac908e78a2b8bba6b0d92a4d51474a6f4e767704",
+          "sizeBytes": 29281678
+        }
+      ]
+    },
+    {
+      "id": "biomedical-ner-all",
+      "version": "int8",
+      "role": "ner",
+      "engine": "onnx_bert_ner",
+      "tier": "low",
+      "minRamMb": 0,
+      "required": true,
+      "wifiOnly": false,
+      "files": [
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/biomedical-ner-all-int8/model.onnx",
+          "sha256": "7f7fbaf4db27c9283fc32a26ad79028ee4f42817877da2a3193e62c3fcda3f00",
+          "sizeBytes": 67002983
+        },
+        {
+          "name": "vocab.txt",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/biomedical-ner-all-int8/vocab.txt",
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "sizeBytes": 231508
+        },
+        {
+          "name": "config.json",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/biomedical-ner-all-int8/config.json",
+          "sha256": "191ba33957599d992b60aa06844d5a4045b29fbb340b96e5b258019b57caf200",
+          "sizeBytes": 5037
+        }
+      ]
+    },
+    {
+      "id": "whisper-small",
+      "version": "int8",
+      "role": "multilingual_asr",
+      "engine": "sherpa_whisper",
+      "tier": "mid",
+      "minRamMb": 4096,
+      "required": true,
+      "wifiOnly": true,
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-small-int8/encoder.onnx",
+          "sha256": "4cbe7b22fa9026b843b60a68640c747de05bafb1a11b57edc0e66c232d9f33a9",
+          "sizeBytes": 112442483
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-small-int8/decoder.onnx",
+          "sha256": "acad50b5c782696e91b55914cc5ab4f756f1532f76e22aa6fc615f39fb69a8ee",
+          "sizeBytes": 262226114
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-small-int8/tokens.txt",
+          "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
+          "sizeBytes": 816730
+        }
+      ]
+    },
+    {
+      "id": "whisper-base",
+      "version": "int8",
+      "role": "multilingual_asr",
+      "engine": "sherpa_whisper",
+      "tier": "low",
+      "minRamMb": 0,
+      "required": true,
+      "wifiOnly": true,
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-base-int8/encoder.onnx",
+          "sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
+          "sizeBytes": 29120534
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-base-int8/decoder.onnx",
+          "sha256": "9759d217388a01b3a4c7c15533201067b48ae819c4daafc8624e64b9409dc02d",
+          "sizeBytes": 130672026
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mahme05/kunjika-models/releases/download/whisper-base-int8/tokens.txt",
+          "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
+          "sizeBytes": 816730
+        }
+      ]
     }
   ]
 }
