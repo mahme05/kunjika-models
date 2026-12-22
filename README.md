@@ -34,4 +34,8 @@ Files are mirrored unchanged from their original publishers.
 | all-MiniLM-L6-v2 | Apache-2.0 | sentence-transformers |
 | Parakeet-TDT-0.6B-v2 (int8 ONNX by k2-fsa) | CC-BY-4.0, © NVIDIA, converted to ONNX/int8 | nvidia/parakeet-tdt-0.6b-v2 |
 | omi-med-stt-v1 (int8 ONNX) | CC-BY-4.0, © Omi Health (fine-tune of NVIDIA Parakeet), converted to ONNX/int8 | Omi Health |
+| pyannote segmentation-3.0 (int8 ONNX by k2-fsa) | MIT | pyannote/segmentation-3.0 |
+| WeSpeaker CAM++ VoxCeleb LM (speaker embeddings) | Apache-2.0 (WeSpeaker); trained on VoxCeleb, CC-BY-4.0 | wenet-e2e/wespeaker via k2-fsa |
+| biomedical-ner-all (DistilBERT, int8 ONNX) | Apache-2.0 | d4data/biomedical-ner-all via onnx-community |
+| Whisper small / base (int8 ONNX by k2-fsa) | MIT, © OpenAI | openai/whisper |
 | Gemma 4 E2B-it (not hosted here) | Apache-2.0 | Google via Hugging Face |
